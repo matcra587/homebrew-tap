@@ -15,19 +15,19 @@ class Slick < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/matcra587/slack-cli/releases/download/v0.8.0/slick_0.8.0_darwin_arm64.tar.gz"
-      sha256 "dec653d334bd8cc32062476506fb6f6e4e2e50b60d3af7d0b855a91f463d1853"
+      url "https://github.com/matcra587/slack-cli/releases/download/v0.8.1/slick_0.8.1_darwin_arm64.tar.gz"
+      sha256 "0d417e1e582bdd263f2e1cfebfac3972f37de162d9eb0a7492aa05dac1384319"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/matcra587/slack-cli/releases/download/v0.8.0/slick_0.8.0_linux_amd64.tar.gz"
-      sha256 "2bf2ebd9c5bf979a9abd3b66a379d0d540f52b0d131d5469d6ded38efdc9ba76"
+      url "https://github.com/matcra587/slack-cli/releases/download/v0.8.1/slick_0.8.1_linux_amd64.tar.gz"
+      sha256 "2827013509abe6d94d39ec7d9c4058fa9f3f12eb6ca6bbbce8c92130400b8d1d"
     end
     on_arm do
-      url "https://github.com/matcra587/slack-cli/releases/download/v0.8.0/slick_0.8.0_linux_arm64.tar.gz"
-      sha256 "04324945a8e38063040247249c0cd743acfbb473743198b67b6d9c45788d79b7"
+      url "https://github.com/matcra587/slack-cli/releases/download/v0.8.1/slick_0.8.1_linux_arm64.tar.gz"
+      sha256 "391c6cb6ee0d85e0b86b16ec874b644680ea8376d387d1324766a0a56e8ca026"
     end
   end
 
